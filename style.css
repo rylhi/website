@@ -1,0 +1,30 @@
+:root{--ink:#14213d;--bg:#eef2f7;--paper:#fff;--muted:#5b6780;--ai:#14213d;--ml:#1d5fd1;--dl:#0e8f8a;--gen:#c2410c}
+*{box-sizing:border-box}
+body{margin:0;font-family:"IBM Plex Sans Arabic","Segoe UI",Tahoma,sans-serif;background:var(--bg);color:var(--ink);line-height:1.9}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--ml);outline-offset:2px}
+header{background:var(--ink);color:#fff}
+nav{max-width:960px;margin:auto;padding:14px 20px;display:flex;flex-wrap:wrap;gap:6px;align-items:center}
+nav strong{margin-inline-end:auto;font-size:1.1rem}
+nav a{text-decoration:none;padding:4px 14px;border-radius:99px;font-size:.95rem}
+nav a:hover,nav a[aria-current]{background:#fff;color:var(--ink)}
+main{max-width:960px;margin:auto;padding:36px 20px 60px}
+h1{font-size:clamp(1.9rem,5vw,3rem);line-height:1.35;margin:0 0 12px}
+h2{margin-top:36px}
+.lead{font-size:1.15rem;color:var(--muted);max-width:60ch}
+.nest{border:3px solid var(--ai);border-radius:22px;padding:18px;background:var(--paper);margin:28px 0}
+.nest .nest{margin:14px 0 0}
+.nest.ml{border-color:var(--ml)}.nest.dl{border-color:var(--dl)}.nest.gen{border-color:var(--gen)}
+.nest>a{font-weight:700;font-size:1.15rem;text-decoration:none}
+.nest>p{margin:2px 0 0;color:var(--muted);font-size:.95rem}
+.box{background:var(--paper);border-radius:14px;padding:18px 22px;margin:14px 0;border-inline-start:6px solid var(--ai)}
+.box.ml{border-color:var(--ml)}.box.dl{border-color:var(--dl)}.box.gen{border-color:var(--gen)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px}
+.grid .box{margin:0}
+.path{font-size:.95rem;color:var(--muted)}
+.pager{display:flex;justify-content:space-between;margin-top:40px;gap:10px;flex-wrap:wrap}
+.pager a{background:var(--ink);color:#fff;text-decoration:none;padding:8px 20px;border-radius:99px}
+footer{text-align:center;color:var(--muted);padding:24px;font-size:.9rem}
+table{width:100%;border-collapse:collapse;background:var(--paper);border-radius:12px;overflow:hidden}
+th,td{padding:10px 14px;text-align:start;border-bottom:1px solid #dde3ee}
+th{background:#dde6f5}
